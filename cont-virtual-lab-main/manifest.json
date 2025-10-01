@@ -1,0 +1,16 @@
+{
+  "short_name": "Contab Lab",
+  "name": "Contab Virtual Lab",
+  "description": "An interactive online platform where accounting students can practice journal entries, prepare financial statements, and simulate real-world accounting scenarios in a virtual ERP environment.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#59130246",
+  "background_color": "#f1f5f9"
+}
